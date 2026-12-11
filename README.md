@@ -27,4 +27,5 @@ python main.py "Hello, how are you?" --source en --target te --speak
 HTML, CSS, JavaScript, Python, MyMemory API, Web Speech API, deep-translator, gTTS
 
 ## Screenshot
-_Add a screenshot of the app here._
+<img width="1907" height="873" alt="image" src="https://github.com/user-attachments/assets/02050190-a9c3-4612-97e7-c602d678be57" />
+
